@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "note": "General reference based on ICH-GCP and common sponsor / ethics requirements. Actual timelines follow the approved protocol, current regulations and your SOPs.",
+    "note_zh": "基于 ICH-GCP 与常见申办方/伦理要求的通用参考。实际时限以已批准方案、现行法规与内部 SOP 为准。"
+  },
+  "definitions": [
+    {"term": "AE", "en": "Adverse Event — any untoward medical occurrence in a subject administered a product, whether or not causally related.", "zh": "不良事件——受试者接受药品后发生的任何不利医学事件，无论是否与研究产品有因果关系。"},
+    {"term": "SAE", "en": "Serious Adverse Event — an AE resulting in death, life-threatening, hospitalization, disability, congenital anomaly, or medically important event.", "zh": "严重不良事件——导致死亡、危及生命、住院、残疾、先天畸形或具医学重要性的 AE。"},
+    {"term": "SUSAR", "en": "Suspected Unexpected Serious Adverse Reaction — an SAE that is both unexpected and suspected to be related to the product.", "zh": "可疑非预期严重不良反应——既非预期又怀疑与产品相关的 SAE。"}
+  ],
+  "timelines": [
+    {"event": "Death or life-threatening SAE", "event_zh": "死亡或危及生命的 SAE", "window": "Immediate / as soon as possible (typically within 24 h)", "window_zh": "立即 / 尽快（通常 24 小时内）", "to": "Sponsor, ethics committee, regulator as applicable", "to_zh": "申办方、伦理委员会，视情况含监管机构"},
+    {"event": "Other SAE (non-fatal)", "event_zh": "其他 SAE（非致死）", "window": "Within 24 h of awareness", "window_zh": "获知后 24 小时内", "to": "Sponsor safety desk; ethics per local rule", "to_zh": "申办方安全性部门；伦理按当地规定"},
+    {"event": "Follow-up information", "event_zh": "随访信息", "window": "As it becomes available", "window_zh": "获得后尽快提交", "to": "Sponsor / ethics", "to_zh": "申办方 / 伦理"},
+    {"event": "SUSAR expedited reporting", "event_zh": "SUSAR 快速报告", "window": "Per sponsor / regulatory requirement", "window_zh": "按申办方 / 法规要求", "to": "Regulator and ethics via sponsor", "to_zh": "由申办方报监管机构与伦理"}
+  ],
+  "steps": [
+    {"en": "Recognize: assess the event against SAE criteria", "zh": "识别：按 SAE 标准评估事件"},
+    {"en": "Document: record in source with onset, severity, causality and outcome", "zh": "记录：在源数据中记录发生时间、严重程度、因果关系与转归"},
+    {"en": "Notify: inform investigator immediately; report per required timeline", "zh": "通知：立即告知研究者；按规定时限报告"},
+    {"en": "Follow up: track until resolution or stabilization", "zh": "随访：跟踪至缓解或稳定"},
+    {"en": "File: keep all reports, receipts and correspondence", "zh": "归档：保存所有报告、回执与往来函件"}
+  ],
+  "redflags": [
+    {"en": "Reporting delayed beyond the required window", "zh": "报告超出规定时限"},
+    {"en": "AE missing from source or CRF", "zh": "AE 未记录于源数据或 CRF"},
+    {"en": "Causality or seriousness not assessed", "zh": "未评估因果关系或严重性"},
+    {"en": "No follow-up of an ongoing SAE", "zh": "持续性 SAE 无随访"}
+  ]
+}
